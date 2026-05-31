@@ -83,6 +83,7 @@
             color: var(--text-main);
             animation: pulse-opacity 1.5s ease-in-out infinite alternate;
         }
+        .loader-logo img { height: 80px; width: auto; }
         .loader-logo span { color: var(--primary); }
 
         @keyframes spin { to { transform: rotate(360deg); } }
@@ -139,7 +140,8 @@
         @keyframes slideDown { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 0.98; } }
         
         .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.5px; }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.5px; display: flex; align-items: center; }
+        .logo img { height: 56px; width: auto; vertical-align: middle; }
         .logo span { color: var(--primary); }
         
         .search-bar {

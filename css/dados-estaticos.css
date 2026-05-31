@@ -67,6 +67,7 @@ ul { list-style: none; }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 .loader-logo { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; }
+.loader-logo img { height: 80px; width: auto; }
 .loader-logo span { color: var(--primary); }
 
 body.loading { overflow: hidden; }
@@ -100,6 +101,7 @@ body.loading { overflow: hidden; }
     font-size: 1.5rem; font-weight: 800;
     display: flex; align-items: center; gap: 10px;
 }
+.demo-login-card .logo img { height: 56px; width: auto; }
 .demo-login-card .logo span { color: var(--primary); }
 .tag {
     font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
@@ -156,8 +158,9 @@ body.loading { overflow: hidden; }
 }
 .logo-sm {
     font-size: 1.2rem; font-weight: 800;
-    white-space: nowrap;
+    white-space: nowrap; display: flex; align-items: center;
 }
+.logo-sm img { height: 50px; width: auto; }
 .logo-sm span { color: var(--primary); }
 .header-badge {
     font-size: 0.65rem; font-weight: 700; text-transform: uppercase;

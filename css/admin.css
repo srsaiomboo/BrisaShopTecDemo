@@ -135,6 +135,7 @@
             font-size: 1.4rem; font-weight: 800; color: var(--text-main);
             margin-bottom: 40px; display: flex; align-items: center; gap: 10px;
         }
+        .logo img { height: 56px; width: auto; }
         .logo span { color: var(--primary); }
         
         .nav-menu { flex-grow: 1; display: flex; flex-direction: column; gap: 5px; }
@@ -170,6 +171,8 @@
             margin-bottom: 30px;
         }
         .content-header h1 { font-size: 1.8rem; font-weight: 800; }
+.header-logo { margin-right: 20px; }
+.header-logo img { height: 36px; width: auto; }
         .header-subtitle { color: var(--text-muted); font-size: 0.85rem; margin-top: 2px; }
         .header-actions { display: flex; align-items: center; gap: 15px; }
 
