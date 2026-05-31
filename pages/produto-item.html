@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 15 Pro Max - BrisaShopTech</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/produto-item.css">
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="simple-spinner"></div>
+        <div class="loader-logo">BrisaShop<span>Tech</span></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span></a>
+            
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search premium tech...">
+            </div>
+
+            <div class="header-actions">
+                <div class="delivery-tag">Free 24h Luanda Delivery</div>
+                <button class="icon-btn" id="theme-toggle" title="Alternar Modo"><i class="fa-solid fa-moon"></i></button>
+                <a href="checkout.html" class="icon-btn"><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="user.html#wishlist" class="icon-btn"><i class="fa-regular fa-heart"></i></a>
+                <a href="user.html" class="icon-btn"><i class="fa-regular fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Breadcrumbs -->
+        <div class="breadcrumb reveal">
+            <a href="../index.html">Home</a> <span>â€º</span>
+            <a href="produtos.html">Smartphones</a> <span>â€º</span>
+            <span class="current">Apple</span>
+        </div>
+
+        <!-- SecÃ§Ã£o do Produto -->
+        <section class="product-hero reveal">
+            
+            <!-- Esquerda: Galeria de Imagens -->
+            <div class="gallery-container">
+                <div class="main-image">
+                    <div class="badges-col">
+                        <span class="badge blue">Novo</span>
+                        <span class="badge yellow">PromoÃ§Ã£o</span>
+                    </div>
+                    <!-- Imagem principal via JS ou padrÃ£o -->
+                    <img id="main-product-image" src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=600&auto=format&fit=crop" alt="iPhone 15 Pro Max Natural Titanium">
+                </div>
+                
+                <div class="thumb-list">
+                    <div class="thumb active js-action-001">
+                        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=200&auto=format&fit=crop" alt="Frente">
+                    </div>
+                    <div class="thumb js-action-002">
+                        <img src="https://images.unsplash.com/photo-1695048064977-80fb229d4d5d?q=80&w=200&auto=format&fit=crop" alt="Traseira">
+                    </div>
+                    <div class="thumb js-action-003">
+                        <img src="https://images.unsplash.com/photo-1696423737330-811c7501a357?q=80&w=200&auto=format&fit=crop" alt="Lado">
+                    </div>
+                    <div class="thumb js-action-004">
+                        <img src="https://images.unsplash.com/photo-1697217316174-8b4e74e4c489?q=80&w=200&auto=format&fit=crop" alt="Detalhe">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direita: Detalhes -->
+            <div class="product-info">
+                <h1>iPhone 15 Pro Max</h1>
+                <div class="product-meta">Marca: Apple &nbsp; â€¢ &nbsp; SKU: IP15PM-256-NT</div>
+                
+                <div class="product-rating">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <strong>4.9</strong> <span><a href="#avaliacoes" class="u-style-001">(128 avaliaÃ§Ãµes)</a></span>
+                </div>
+
+                <div class="price-box">
+                    <div>
+                        <span class="price-current">1.250.000 Kz</span>
+                        <span class="price-old">1.450.000 Kz</span>
+                    </div>
+                    <span class="stock-status">DisponÃ­vel em stock. Envio imediato.</span>
+                </div>
+
+                <!-- Cores -->
+                <div class="variant-group">
+                    <span class="variant-label">Cor: <span id="color-name" class="u-style-002">Natural Titanium</span></span>
+                    <div class="color-options">
+                        <button class="color-btn color-1 active js-action-005"></button>
+                        <button class="color-btn color-2 js-action-006"></button>
+                        <button class="color-btn color-3 js-action-007"></button>
+                    </div>
+                </div>
+
+                <!-- Armazenamento -->
+                <div class="variant-group">
+                    <span class="variant-label">Armazenamento</span>
+                    <div class="storage-options">
+                        <button class="storage-btn active js-action-008">256GB</button>
+                        <button class="storage-btn js-action-008">512GB</button>
+                    </div>
+                </div>
+
+                <!-- BotÃµes -->
+                <div class="action-buttons">
+                    <a href="checkout.html" class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> ADICIONAR AO CARRINHO</a>
+                    <a href="checkout.html" class="btn-buy"><i class="fa-solid fa-bolt"></i> COMPRAR AGORA</a>
+                </div>
+
+                <!-- Perks -->
+                <div class="product-features">
+                    <div class="feature-item"><i class="fa-solid fa-truck-fast"></i> Entrega em 24h</div>
+                    <div class="feature-item"><i class="fa-solid fa-shield-check"></i> Garantia de 1 Ano</div>
+                    <div class="feature-item"><i class="fa-solid fa-credit-card"></i> Pagamento Multicaixa</div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Tabs Section -->
+        <section class="tabs-section reveal">
+            <div class="tab-headers">
+                <button class="tab-btn active js-action-009">DescriÃ§Ã£o</button>
+                <button class="tab-btn js-action-010">EspecificaÃ§Ãµes</button>
+                <button class="tab-btn js-action-011">AvaliaÃ§Ãµes</button>
+            </div>
+
+            <div id="descricao" class="tab-content active">
+                <p>O iPhone 15 Pro Max Ã© o primeiro iPhone feito de titÃ¢nio aeroespacial, a mesma liga usada em naves espaciais para missÃµes a Marte. O titÃ¢nio tem uma das melhores relaÃ§Ãµes resistÃªncia-peso de qualquer metal, tornando estes os nossos modelos Pro mais leves de sempre. Vai notar a diferenÃ§a assim que pegar num.</p>
+                <p>Equipado com o chip A17 Pro, um monstro de desempenho que transforma os jogos mÃ³veis com grÃ¡ficos incrÃ­veis e ray tracing acelerado por hardware. O sistema de cÃ¢maras Pro captura imagens com detalhes e cores sem precedentes, apresentando o zoom Ã³tico mais longo num iPhone.</p>
+            </div>
+            <div id="especificacoes" class="tab-content">
+                <p><strong>EcrÃ£:</strong> Super Retina XDR OLED de 6.7 polegadas, ProMotion 120Hz.</p>
+                <p><strong>Processador:</strong> A17 Pro (3 nm).</p>
+                <p><strong>CÃ¢maras:</strong> Sistema Pro (48 MP Principal + 12 MP Ultra Grande Angular + 12 MP Teleobjetiva com Zoom 5x).</p>
+                <p><strong>Material:</strong> Design em TitÃ¢nio com Ceramic Shield frontal.</p>
+                <p><strong>Conectividade:</strong> USB-C, 5G, Wi-Fi 6E.</p>
+            </div>
+            <div id="avaliacoes" class="tab-content">
+                <p><strong>ClassificaÃ§Ã£o Geral:</strong> 4.9/5 (Baseado em 128 avaliaÃ§Ãµes).</p>
+                <p><em>"A qualidade de construÃ§Ã£o em titÃ¢nio Ã© fantÃ¡stica. Muito mais leve do que o modelo do ano passado."</em> - Cliente Verificado</p>
+                <p><em>"As cÃ¢maras sÃ£o de outro nÃ­vel, especialmente o zoom 5x."</em> - Cliente Verificado</p>
+            </div>
+        </section>
+
+        <!-- Produtos Relacionados -->
+        <section class="related-products reveal">
+            <h2>Produtos Relacionados</h2>
+            <div class="grid-4">
+                
+                <!-- Rel 1 -->
+                <div class="product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?q=80&w=400&auto=format&fit=crop" alt="PS5">
+                    </div>
+                    <div class="card-category">Gaming</div>
+                    <a href="produto-item.html"><h3 class="card-title">PlayStation 5 Slim</h3></a>
+                    <div class="card-rating"><i class="fa-solid fa-star"></i> <span>4.8</span></div>
+                    <div class="card-price">450.000 Kz</div>
+                </div>
+
+                <!-- Rel 2 -->
+                <div class="product-card">
+                    <span class="card-badge">Novo</span>
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=400&auto=format&fit=crop" alt="S24 Ultra">
+                    </div>
+                    <div class="card-category">Smartphones</div>
+                    <a href="produto-item.html"><h3 class="card-title">Samsung S24 Ultra</h3></a>
+                    <div class="card-rating"><i class="fa-solid fa-star"></i> <span>4.9</span></div>
+                    <div class="card-price">1.100.000 Kz</div>
+                </div>
+
+                <!-- Rel 3 -->
+                <div class="product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?q=80&w=400&auto=format&fit=crop" alt="Sony Headphones">
+                    </div>
+                    <div class="card-category">Ãudio</div>
+                    <a href="produto-item.html"><h3 class="card-title">Sony WH-1000XM5</h3></a>
+                    <div class="card-rating"><i class="fa-solid fa-star"></i> <span>4.7</span></div>
+                    <div class="card-price">280.000 Kz</div>
+                </div>
+
+                <!-- Rel 4 -->
+                <div class="product-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?q=80&w=400&auto=format&fit=crop" alt="Apple Watch">
+                    </div>
+                    <div class="card-category">Wearables</div>
+                    <a href="produto-item.html"><h3 class="card-title">Apple Watch Ultra 2</h3></a>
+                    <div class="card-rating"><i class="fa-solid fa-star"></i> <span>4.9</span></div>
+                    <div class="card-price">750.000 Kz</div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">BrisaShop<span class="u-style-003">Tech</span></a>
+                <p>Premium Tech in Angola.</p>
+                <small>&copy; 2024 BrisaShopTech.</small>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>NavegaÃ§Ã£o</h4>
+                    <ul>
+                        <li><a href="../index.html">About Us</a></li>
+                        <li><a href="checkout.html">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="checkout.html">Shipping Policy</a></li>
+                        <li><a href="user.html#pedidos">Returns</a></li>
+                        <li><a href="admin.html">Portal Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-icons">
+                        <a href="produto-item.html"><i class="fa-solid fa-share-nodes"></i></a>
+                        <a href="../index.html"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/produto-item.js"></script>
+</body>
+</html>
+
+

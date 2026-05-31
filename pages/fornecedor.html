@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Fornecedor - BrisaShopTech</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/fornecedor.css">
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="simple-spinner"></div>
+        <div class="loader-logo">BrisaShop<span>Tech</span></div>
+    </div>
+
+    <section class="demo-login" id="supplier-login" aria-label="Login fornecedor demo">
+        <div class="demo-login-card">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span></a>
+            <div>
+                <span class="portal-tag">Painel do Fornecedor</span>
+                <h1>Acesso fornecedor demo</h1>
+                <p>Dados estaticos para apresentar vendas, stock, pagamentos e alertas do fornecedor.</p>
+            </div>
+            <div class="demo-credentials">
+                <span>Credenciais demo</span>
+                <strong>fornecedor@brisashoptech.ao</strong>
+                <strong>FornecedorDemo2026</strong>
+            </div>
+            <form id="supplier-login-form">
+                <label>Email <input id="supplier-email" type="email" value="fornecedor@brisashoptech.ao"></label>
+                <label>Senha <input id="supplier-password" type="password" value="FornecedorDemo2026"></label>
+                <button class="demo-login-btn" type="submit"><i class="fa-solid fa-arrow-right-to-bracket"></i> Entrar como fornecedor</button>
+                <p class="login-error" id="supplier-login-error">Use as credenciais demo acima.</p>
+            </form>
+        </div>
+    </section>
+
+    <div class="portal-layout" id="supplier-app">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span></a>
+            <div class="portal-tag">Painel do Fornecedor</div>
+            
+            <ul class="nav-menu">
+                <li><a href="fornecedor.html" class="nav-item active"><i class="fa-solid fa-chart-line"></i> Visao Geral</a></li>
+                <li><a href="#produtos" class="nav-item"><i class="fa-solid fa-box"></i> Meus Produtos</a></li>
+                <li><a href="#vendas" class="nav-item"><i class="fa-solid fa-file-invoice-dollar"></i> Vendas e Relatorios</a></li>
+                <li><a href="#stock" class="nav-item"><i class="fa-solid fa-warehouse"></i> Gestao de Stock</a></li>
+                <li><a href="#pagamentos" class="nav-item"><i class="fa-solid fa-credit-card"></i> Pagamentos</a></li>
+                <li><a href="#configuracoes" class="nav-item"><i class="fa-solid fa-gear"></i> Configuracoes</a></li>
+            </ul>
+
+            <div class="supplier-profile-sm">
+                <div class="avatar-sm">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Angola">
+                </div>
+                <div>
+                    <div class="u-style-001">Apple Angola</div>
+                    <div class="u-style-002">ID: SUP-APL-LA</div>
+                </div>
+                <button class="u-style-003 js-supplier-logout"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Header -->
+            <header class="content-header reveal">
+                <div class="u-style-004">
+                    <button id="mobile-menu-toggle" class="u-style-005"><i class="fa-solid fa-bars"></i></button>
+                    <div>
+                        <h1>Bem-vindo, Apple Angola</h1>
+                        <p class="demo-subtitle">Conta demo: fornecedor@brisashoptech.ao</p>
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="search-bar-admin">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Pesquisar produtos, faturas...">
+                    </div>
+                    <button class="theme-toggle" id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+                    <button class="icon-btn-header">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notif-badge"></span>
+                    </button>
+                    <button class="demo-action js-open-supplier-modal" data-modal="payment"><i class="fa-solid fa-receipt"></i> Ver pagamento</button>
+                </div>
+            </header>
+
+            <div class="demo-strip reveal">
+                <div><span>Demo fornecedor</span><strong>KPIs, vendas, faturas e stock sao estaticos.</strong></div>
+                <button class="js-open-supplier-modal" data-modal="profile"><i class="fa-solid fa-building"></i> Perfil fornecedor</button>
+            </div>
+
+            <!-- KPI Grid -->
+            <div class="kpi-grid reveal u-style-006" id="pagamentos">
+                <div class="kpi-card">
+                    <div class="kpi-header"><span>VENDAS (ESTE MES)</span><i class="fa-solid fa-cash-register u-style-007"></i></div>
+                    <h3>15.200.000 Kz</h3>
+                    <div class="kpi-meta">112 unidades vendidas</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-header"><span>PRODUTOS ATIVOS</span><i class="fa-solid fa-box u-style-008"></i></div>
+                    <h3>24</h3>
+                    <div class="kpi-meta">Em 3 categorias</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-header"><span>VALOR EM STOCK</span><i class="fa-solid fa-warehouse u-style-009"></i></div>
+                    <h3>185.000.000 Kz</h3>
+                    <div class="kpi-meta">PreÃ§o de revenda estimado</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-header"><span>PROXIMO PAGAMENTO</span><i class="fa-solid fa-credit-card u-style-010"></i></div>
+                    <h3>8.500.000 Kz</h3>
+                    <div class="kpi-meta">Previsao: 05 Jun 2026</div>
+                </div>
+            </div>
+
+            <!-- GrÃ¡fico e Alertas -->
+            <div class="secondary-grid reveal u-style-011" id="vendas">
+                <div class="panel">
+                    <div class="panel-header"><h2>Desempenho de Vendas (Semanal)</h2></div>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar-wrapper"><div class="chart-bar bar-1"></div><span class="chart-label">Sem 1</span></div>
+                        <div class="chart-bar-wrapper"><div class="chart-bar bar-2"></div><span class="chart-label">Sem 2</span></div>
+                        <div class="chart-bar-wrapper"><div class="chart-bar bar-3"></div><span class="chart-label">Sem 3 (Atual)</span></div>
+                        <div class="chart-bar-wrapper"><div class="chart-bar bar-4"></div><span class="chart-label">Projecao</span></div>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h2>Alertas e Notificacoes</h2></div>
+                    <div class="alert-list" id="supplier-alerts"></div>
+                </div>
+            </div>
+
+            <!-- Tabela de InventÃ¡rio -->
+            <div class="panel reveal u-style-012" id="produtos">
+                <div class="panel-header" id="stock"><h2>Visao Geral de Stock (Alta Gama)</h2></div>
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>SKU Brisa</th>
+                                <th>PreÃ§o Un. (Revenda)</th>
+                                <th>Qtd. Stock Brisa</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="supplier-stock-body"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="supplier-cards reveal">
+                <section class="panel">
+                    <div class="panel-header"><h2>Faturas Recentes</h2></div>
+                    <div class="supplier-list" id="supplier-invoices"></div>
+                </section>
+                <section class="panel">
+                    <div class="panel-header"><h2>Suporte Comercial</h2></div>
+                    <div class="support-card">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=500&auto=format&fit=crop" alt="Suporte comercial">
+                        <div>
+                            <h3>Gestor dedicado Brisa</h3>
+                            <p>Carla Mendes - parcerias e reposicao premium.</p>
+                            <button class="demo-action js-open-supplier-modal" data-modal="support">Abrir conversa demo</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <span id="configuracoes"></span>
+
+        </main>
+    </div>
+
+    <div class="demo-modal" id="supplier-modal" aria-hidden="true">
+        <div class="demo-modal-card">
+            <button class="modal-close" id="supplier-modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div id="supplier-modal-content"></div>
+        </div>
+    </div>
+    <script src="../js/fornecedor.js"></script>
+</body>
+</html>
+
+

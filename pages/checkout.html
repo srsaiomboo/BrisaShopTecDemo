@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Seguro - BrisaShopTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+    <header class="container reveal">
+        <a href="../index.html" class="logo"><i class="fa-solid fa-bolt"></i> Brisa Shop<span>Tech</span></a>
+        <button class="theme-toggle" id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+    </header>
+
+    <main class="container">
+
+        <div class="page-title reveal">
+            <h1>Checkout Seguro</h1>
+            <p>Conclua o seu pedido em 3 passos simples.</p>
+        </div>
+
+        <div class="step-indicator reveal">
+            <div class="step-ind active" data-step="1">
+                <span class="step-ind-num">1</span>
+                <span class="step-ind-label">Carrinho</span>
+            </div>
+            <div class="step-ind-line"></div>
+            <div class="step-ind" data-step="2">
+                <span class="step-ind-num">2</span>
+                <span class="step-ind-label">Entrega</span>
+            </div>
+            <div class="step-ind-line"></div>
+            <div class="step-ind" data-step="3">
+                <span class="step-ind-num">3</span>
+                <span class="step-ind-label">Pagamento</span>
+            </div>
+        </div>
+
+        <div class="checkout-layout">
+
+            <div class="checkout-steps">
+
+                <div class="step-card" data-step-content="1">
+                    <div class="step-header">
+                        <div class="step-number active">1</div>
+                        <h2 class="step-title active">Revisar Carrinho</h2>
+                    </div>
+
+                    <div class="cart-list" id="cart-list">
+                        <div class="cart-item" data-cart-id="0">
+                            <div class="item-img">
+                                <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=200&auto=format&fit=crop" alt="iPhone 15 Pro Max">
+                            </div>
+                            <div class="item-details">
+                                <h3 class="item-title">iPhone 15 Pro Max 256GB</h3>
+                                <p class="item-variant">Titânio Natural</p>
+                                <div class="qty-controls">
+                                    <button class="qty-btn js-qty-down"><i class="fa-solid fa-minus"></i></button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn js-qty-up"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="item-price" data-price="1250000">1.250.000 Kz</div>
+                            <button class="item-remove js-remove-item" title="Remover"><i class="fa-solid fa-trash-can"></i></button>
+                        </div>
+
+                        <div class="cart-item" data-cart-id="1">
+                            <div class="item-img">
+                                <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?q=80&w=200&auto=format&fit=crop" alt="PlayStation 5">
+                            </div>
+                            <div class="item-details">
+                                <h3 class="item-title">PlayStation 5 Slim</h3>
+                                <p class="item-variant">Standard Edition</p>
+                                <div class="qty-controls">
+                                    <button class="qty-btn js-qty-down"><i class="fa-solid fa-minus"></i></button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn js-qty-up"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="item-price" data-price="450000">450.000 Kz</div>
+                            <button class="item-remove js-remove-item" title="Remover"><i class="fa-solid fa-trash-can"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card" data-step-content="2" style="display:none">
+                    <div class="step-header">
+                        <div class="step-number">2</div>
+                        <h2 class="step-title">Detalhes de Entrega</h2>
+                    </div>
+
+                    <div class="delivery-methods">
+                        <button class="method-btn active js-delivery-method" data-method="domicilio">
+                            <i class="fa-solid fa-truck"></i> Entrega ao Domicílio
+                        </button>
+                        <button class="method-btn js-delivery-method" data-method="loja">
+                            <i class="fa-solid fa-store"></i> Recolha na Loja
+                        </button>
+                    </div>
+
+                    <div class="form-grid" id="delivery-form">
+                        <div class="form-group full">
+                            <label>Nome Completo <span class="required">*</span></label>
+                            <input type="text" class="form-control input-white" id="field-name" placeholder="O seu nome completo" required>
+                            <span class="field-error">Campo obrigatório</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Email <span class="required">*</span></label>
+                            <input type="email" class="form-control input-white" id="field-email" value="cliente@example.com" required>
+                            <span class="field-error">Email inválido</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Telefone <span class="required">*</span></label>
+                            <input type="tel" class="form-control input-white" id="field-phone" placeholder="+244 900 000 000" required>
+                            <span class="field-error">Telefone obrigatório</span>
+                        </div>
+                        <div class="form-group">
+                            <label>Província <span class="required">*</span></label>
+                            <select class="form-control input-dark" id="field-province">
+                                <option value="">Seleccionar</option>
+                                <option value="Luanda" selected>Luanda</option>
+                                <option value="Benguela">Benguela</option>
+                                <option value="Huíla">Huíla</option>
+                                <option value="Huambo">Huambo</option>
+                            </select>
+                            <span class="field-error">Seleccione a província</span>
+                        </div>
+                        <div class="form-group full" id="field-municipio-group">
+                            <label>Município <span class="required">*</span></label>
+                            <select class="form-control input-dark" id="field-municipio">
+                                <option value="">Seleccionar</option>
+                                <option value="Talatona" selected>Talatona</option>
+                                <option value="Belas">Belas</option>
+                                <option value="Kilamba">Kilamba</option>
+                                <option value="Maianga">Maianga</option>
+                                <option value="Ingombota">Ingombota</option>
+                            </select>
+                            <span class="field-error">Seleccione o município</span>
+                        </div>
+                        <div class="form-group full" id="field-address-group">
+                            <label>Endereço Detalhado <span class="required">*</span></label>
+                            <textarea class="form-control input-dark" id="field-address" placeholder="Rua, Bairro, Ponto de Referência" required></textarea>
+                            <span class="field-error">Endereço obrigatório</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card" data-step-content="3" style="display:none">
+                    <div class="step-header">
+                        <div class="step-number">3</div>
+                        <h2 class="step-title">Pagamento</h2>
+                    </div>
+
+                    <div class="payment-methods">
+                        <button class="payment-btn active js-payment-method" data-method="multicaixa">
+                            <i class="fa-solid fa-money-check-dollar"></i>
+                            <span>Multicaixa Express</span>
+                        </button>
+                        <button class="payment-btn js-payment-method" data-method="transferencia">
+                            <i class="fa-solid fa-building-columns icon-transf"></i>
+                            <span>Transferência Bancária</span>
+                        </button>
+                        <button class="payment-btn js-payment-method" data-method="entrega">
+                            <i class="fa-solid fa-box-open icon-entrega"></i>
+                            <span>Pagamento na Entrega</span>
+                        </button>
+                    </div>
+
+                    <div class="payment-detail" id="payment-detail">
+                        <p><i class="fa-solid fa-circle-check"></i> Pagamento seguro via referência Multicaixa.</p>
+                        <p class="payment-note">Receberá as instruções por email e SMS após confirmação.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="checkout-sidebar reveal">
+                <div class="summary-card">
+                    <h3 class="summary-title">Resumo do Pedido</h3>
+
+                    <div class="summary-items" id="summary-items"></div>
+
+                    <div class="summary-row text-muted">
+                        <span>Entrega</span>
+                        <span class="free" id="summary-delivery">GRÁTIS</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="total-row">
+                        <span class="total-label">Total a Pagar</span>
+                        <span class="total-price" id="summary-total">0 Kz</span>
+                    </div>
+
+                    <button class="btn-confirm js-next-step" id="btn-main-action">
+                        <i class="fa-solid fa-arrow-right"></i> Continuar
+                    </button>
+
+                    <div class="security-badge">
+                        <i class="fa-solid fa-shield-halved"></i> Transacção 100% Segura
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Pedido Confirmado!</h2>
+            <p class="modal-order-num">Nº <strong id="modal-order-id">BR-0000</strong></p>
+            <p>Receberá a confirmação e os detalhes de pagamento no seu email e telefone.</p>
+            <div class="modal-details" id="modal-details"></div>
+            <a href="../index.html" class="btn-primary-modal">
+                <i class="fa-solid fa-store"></i> Voltar à Loja
+            </a>
+        </div>
+    </div>
+
+    <script src="../js/checkout.js"></script>
+</body>
+</html>

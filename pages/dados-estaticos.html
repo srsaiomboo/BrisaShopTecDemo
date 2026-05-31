@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados Estáticos - BrisaShopTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/dados-estaticos.css">
+</head>
+<body class="loading">
+
+    <div id="preloader">
+        <div class="simple-spinner"></div>
+        <div class="loader-logo">BrisaShop<span>Tech</span></div>
+    </div>
+
+    <section class="demo-login" id="demo-login">
+        <div class="demo-login-card">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span> <small class="tag">Dados</small></a>
+            <h1>Apresentação Comercial</h1>
+            <p>Dashboard de dados estáticos para apresentação ao cliente. Números, métricas e projeções do mercado tech em Angola.</p>
+            <div class="demo-credentials">
+                <span>Informação</span>
+                <strong>Dados simulados para demonstração</strong>
+                <small>Todos os valores e métricas são ilustrativos</small>
+            </div>
+            <button class="btn-primary" id="enter-dashboard">
+                <i class="fa-solid fa-chart-simple"></i> Ver Dashboard
+            </button>
+        </div>
+    </section>
+
+    <div class="dashboard-wrapper" id="dashboard-app">
+        <header class="dash-header">
+            <div class="dash-header-left">
+                <a href="../index.html" class="logo-sm">BrisaShop<span>Tech</span></a>
+                <span class="header-badge">Dados Estáticos</span>
+            </div>
+            <div class="dash-header-center">
+                <h1>Dashboard Comercial</h1>
+                <p>Mercado Tech • Luanda, Angola • Dados Simulados</p>
+            </div>
+            <div class="dash-header-right">
+                <button class="icon-btn" id="theme-toggle-dash" title="Alternar tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="icon-btn" id="reset-layout" title="Repor disposição">
+                    <i class="fa-solid fa-arrow-rotate-left"></i>
+                </button>
+                <button class="icon-btn" id="fullscreen-toggle" title="Ecrã inteiro">
+                    <i class="fa-solid fa-expand"></i>
+                </button>
+                <button class="btn-logout" id="btn-logout">
+                    <i class="fa-solid fa-right-from-bracket"></i> Sair
+                </button>
+            </div>
+        </header>
+
+        <div class="demo-strip">
+            <div>
+                <span><i class="fa-solid fa-info-circle"></i> Modo apresentação</span>
+                <strong>Dashboard estático com dados comerciais simulados para apresentação ao cliente.</strong>
+            </div>
+            <a href="../index.html" class="strip-link"><i class="fa-solid fa-store"></i> Visitar Loja</a>
+        </div>
+
+        <div class="kpi-strip" id="kpi-strip">
+            <div class="kpi-block" data-kpi="receita">
+                <span class="kpi-label">Receita Total (mês)</span>
+                <strong class="kpi-value" id="kpi-receita">---</strong>
+                <span class="kpi-trend up"><i class="fa-solid fa-caret-up"></i> +12.5%</span>
+            </div>
+            <div class="kpi-block" data-kpi="pedidos">
+                <span class="kpi-label">Encomendas</span>
+                <strong class="kpi-value" id="kpi-pedidos">---</strong>
+                <span class="kpi-trend up"><i class="fa-solid fa-caret-up"></i> +8.3%</span>
+            </div>
+            <div class="kpi-block" data-kpi="clientes">
+                <span class="kpi-label">Clientes Activos</span>
+                <strong class="kpi-value" id="kpi-clientes">---</strong>
+                <span class="kpi-trend up"><i class="fa-solid fa-caret-up"></i> +21%</span>
+            </div>
+            <div class="kpi-block" data-kpi="conversao">
+                <span class="kpi-label">Taxa Conversão</span>
+                <strong class="kpi-value" id="kpi-conversao">---</strong>
+                <span class="kpi-trend down"><i class="fa-solid fa-caret-down"></i> -0.8%</span>
+            </div>
+        </div>
+
+        <div class="widget-grid" id="widget-grid">
+            <div class="widget" data-widget="vendas" style="--widget-col: 2; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-chart-line"></i> Vendas (Kz)</h2>
+                    <select class="period-select" id="period-select">
+                        <option value="7d">Últimos 7 dias</option>
+                        <option value="mes" selected>Este Mês</option>
+                        <option value="ano">Este Ano</option>
+                    </select>
+                </div>
+                <div class="widget-body">
+                    <div class="chart-area" id="chart-area"></div>
+                </div>
+            </div>
+
+            <div class="widget" data-widget="produtos" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-cube"></i> Top Produtos</h2>
+                    <span class="widget-badge">Mais vendidos</span>
+                </div>
+                <div class="widget-body widget-scroll" id="top-products"></div>
+            </div>
+
+            <div class="widget" data-widget="geografia" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-location-dot"></i> Distribuição</h2>
+                    <span class="widget-badge">Luanda</span>
+                </div>
+                <div class="widget-body widget-scroll" id="geo-distribution"></div>
+            </div>
+
+            <div class="widget" data-widget="pedidos" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-truck"></i> Últimos Pedidos</h2>
+                    <a href="#" class="widget-link">Ver todos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="widget-body widget-scroll" id="recent-orders"></div>
+            </div>
+
+            <div class="widget" data-widget="categorias" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-tag"></i> Categorias</h2>
+                    <span class="widget-badge">Desempenho</span>
+                </div>
+                <div class="widget-body" id="category-breakdown"></div>
+            </div>
+
+            <div class="widget" data-widget="crescimento" style="--widget-col: 2; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-arrow-trend-up"></i> Crescimento Mensal</h2>
+                    <span class="widget-badge">2024-2026</span>
+                </div>
+                <div class="widget-body">
+                    <div class="chart-area" id="growth-chart"></div>
+                </div>
+            </div>
+
+            <div class="widget" data-widget="clientes" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-users"></i> Clientes Top</h2>
+                    <span class="widget-badge">VIP</span>
+                </div>
+                <div class="widget-body widget-scroll" id="top-customers"></div>
+            </div>
+
+            <div class="widget" data-widget="metas" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-bullseye"></i> Metas vs Realizado</h2>
+                    <span class="widget-badge">Q2 2026</span>
+                </div>
+                <div class="widget-body" id="goals-display"></div>
+            </div>
+
+            <div class="widget" data-widget="stock" style="--widget-col: 1; --widget-row: 1;">
+                <div class="widget-header">
+                    <h2><i class="fa-solid fa-warehouse"></i> Alertas Stock</h2>
+                    <span class="widget-badge warning">Atenção</span>
+                </div>
+                <div class="widget-body widget-scroll" id="stock-alerts"></div>
+            </div>
+        </div>
+
+        <footer class="dash-footer">
+            <span>BrisaShopTech © 2026 — Luanda, Angola</span>
+            <span>Dashboard de dados estáticos v1.0</span>
+        </footer>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../js/dados-estaticos.js"></script>
+</body>
+</html>

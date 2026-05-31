@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Painel - BrisaShopTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="loading">
+
+    <div id="preloader">
+        <div class="simple-spinner"></div>
+        <div class="loader-logo">BrisaShop<span>Tech</span></div>
+    </div>
+
+    <section class="demo-login" id="demo-login" aria-label="Login demo">
+        <div class="demo-login-card">
+            <div>
+                <a href="../index.html" class="logo">BrisaShop<span>Tech</span> <small class="u-style-001">Admin</small></a>
+                <h1>Acesso de demonstra&ccedil;&atilde;o</h1>
+                <p>Painel est&aacute;tico com dados comerciais simulados para apresenta&ccedil;&atilde;o ao cliente.</p>
+            </div>
+            <div class="demo-credentials">
+                <span>Credenciais demo</span>
+                <strong>admin@brisashoptech.ao</strong>
+                <strong>BrisaDemo2026</strong>
+            </div>
+            <form id="demo-login-form">
+                <label>
+                    Email
+                    <input type="email" id="demo-email" value="admin@brisashoptech.ao" autocomplete="username">
+                </label>
+                <label>
+                    Senha
+                    <input type="password" id="demo-password" value="BrisaDemo2026" autocomplete="current-password">
+                </label>
+                <button class="btn-primary demo-login-btn" type="submit">
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i> Entrar no painel
+                </button>
+                <p class="login-error" id="login-error">Use as credenciais demo acima.</p>
+            </form>
+        </div>
+    </section>
+
+    <div class="admin-layout" id="admin-app">
+        <aside class="sidebar" id="sidebar">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span> <small class="u-style-001">Admin</small></a>
+
+            <ul class="nav-menu">
+                <li><a href="admin.html" class="nav-item active"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li><a href="#inventario" class="nav-item"><i class="fa-solid fa-box"></i> Produtos</a></li>
+                <li><a href="#pedidos" class="nav-item"><i class="fa-solid fa-cart-shopping"></i> Encomendas</a></li>
+                <li><a href="#clientes" class="nav-item"><i class="fa-solid fa-users"></i> Clientes</a></li>
+                <li><a href="#relatorios" class="nav-item"><i class="fa-solid fa-chart-line"></i> Relatorios</a></li>
+                <li><a href="#marketing" class="nav-item"><i class="fa-solid fa-bullhorn"></i> Marketing</a></li>
+                <li><a href="#definicoes" class="nav-item"><i class="fa-solid fa-gear"></i> Definicoes</a></li>
+            </ul>
+
+            <div class="admin-profile-sm">
+                <div class="avatar-sm">AM</div>
+                <div>
+                    <div class="u-style-002">Ana Martins</div>
+                    <div class="u-style-003">Super Admin Demo</div>
+                </div>
+                <button class="u-style-004 js-logout" title="Sair"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header reveal">
+                <div class="u-style-005">
+                    <button class="icon-btn-header u-style-006" id="mobile-menu-toggle"><i class="fa-solid fa-bars"></i></button>
+                    <div>
+                        <h1>Dashboard</h1>
+                        <p class="header-subtitle">Dados estaticos de demonstra&ccedil;&atilde;o - Luanda, Angola</p>
+                    </div>
+                </div>
+
+                <div class="header-actions">
+                    <div class="search-bar-admin">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="admin-search" placeholder="Pesquisar pedidos, produtos...">
+                    </div>
+
+                    <button class="theme-toggle" id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+
+                    <button class="icon-btn-header">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notif-badge"></span>
+                    </button>
+
+                    <button class="btn-primary u-style-007 js-scroll-inventory">
+                        <i class="fa-solid fa-plus"></i> Novo Produto
+                    </button>
+                </div>
+            </header>
+
+            <div class="demo-strip reveal">
+                <div>
+                    <span>Demo offline</span>
+                    <strong>Todos os numeros, clientes, pedidos e acessos sao estaticos.</strong>
+                </div>
+                <a href="../index.html"><i class="fa-solid fa-store"></i> Ver loja</a>
+            </div>
+
+            <div class="kpi-grid reveal u-style-008" id="kpi-grid"></div>
+
+            <div class="secondary-grid reveal u-style-010" id="relatorios">
+                <div class="panel" id="pedidos">
+                    <div class="panel-header">
+                        <h2>Visao Geral de Vendas (Kz)</h2>
+                        <select class="nav-item u-style-011" id="period-select">
+                            <option value="7d">Ultimos 7 dias</option>
+                            <option value="mes">Este Mes</option>
+                            <option value="ano">Este Ano</option>
+                        </select>
+                    </div>
+                    <div class="chart-placeholder" id="sales-chart"></div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Pedidos Recentes</h2>
+                        <a href="#pedidos" class="panel-action">Ver Todos</a>
+                    </div>
+                    <div class="recent-orders-list" id="recent-orders"></div>
+                </div>
+            </div>
+
+            <div class="panel inventory-panel reveal u-style-012" id="inventario">
+                <div class="panel-header">
+                    <h2>Gestao de Inventario</h2>
+                    <div class="u-style-013">
+                        <button class="nav-item u-style-011" id="low-stock-filter"><i class="fa-solid fa-filter"></i> Filtrar Stock Baixo</button>
+                    </div>
+                </div>
+
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>SKU</th>
+                                <th>Preco Base</th>
+                                <th>Stock</th>
+                                <th>Status</th>
+                                <th>Acoes</th>
+                            </tr>
+                        </thead>
+                        <tbody id="inventory-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="insights-grid reveal" id="clientes">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h2>Clientes em Destaque</h2>
+                        <span class="panel-action">CRM demo</span>
+                    </div>
+                    <div class="customer-list" id="customer-list"></div>
+                </section>
+
+                <section class="panel" id="marketing">
+                    <div class="panel-header">
+                        <h2>Campanhas Ativas</h2>
+                        <span class="panel-action">Marketing</span>
+                    </div>
+                    <div class="campaign-list" id="campaign-list"></div>
+                </section>
+            </div>
+
+            <footer class="admin-footer" id="definicoes">
+                BrisaShopTech Admin Panel - Luanda, Angola - Demo 2026
+            </footer>
+        </main>
+    </div>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html>

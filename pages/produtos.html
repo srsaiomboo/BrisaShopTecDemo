@@ -1,0 +1,345 @@
+﻿<!DOCTYPE html>
+<html lang="pt-AO" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphones - BrisaShopTech</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/produtos.css">
+</head>
+<body class="loading">
+
+    <!-- Preloader Simples -->
+    <div id="preloader">
+        <div class="simple-spinner"></div>
+        <div class="loader-logo">BrisaShop<span>Tech</span></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">BrisaShop<span>Tech</span></a>
+            
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Pesquisar produtos...">
+            </div>
+
+            <div class="header-actions">
+                <div class="delivery-tag"><i class="fa-solid fa-truck-fast"></i> FREE 24H LUANDA DELIVERY</div>
+                <button class="icon-btn" id="theme-toggle" title="Alternar Modo">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="user.html#wishlist" class="icon-btn"><i class="fa-regular fa-heart"></i></a>
+                <a href="user.html" class="icon-btn"><i class="fa-regular fa-user"></i></a>
+                <a href="checkout.html" class="icon-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Header da PÃ¡gina -->
+        <div class="page-header reveal">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> <span>â€º</span> <span class="u-style-001">Smartphones</span>
+            </div>
+            <div class="title-row">
+                <div>
+                    <h1>Smartphones</h1>
+                    <p>Os dispositivos mais avanÃ§ados com entrega rÃ¡pida em Luanda.</p>
+                </div>
+                <div class="sort-box">
+                    <span>ORDENAR POR</span>
+                    <select class="sort-select">
+                        <option>Mais Relevante</option>
+                        <option>Menor PreÃ§o</option>
+                        <option>Maior PreÃ§o</option>
+                        <option>LanÃ§amentos</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-layout">
+            <!-- Sidebar / Filtros -->
+            <aside class="sidebar reveal">
+                <!-- Marca -->
+                <div class="filter-widget">
+                    <div class="filter-header js-action-001">
+                        <span>MARCA</span>
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                    <div class="filter-content">
+                        <label class="checkbox-label">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                            <span>Apple</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                            <span>Samsung</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Huawei</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Xiaomi</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- PreÃ§o -->
+                <div class="filter-widget">
+                    <div class="filter-header js-action-001">
+                        <span>PREÃ‡O (KZ)</span>
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                    <div class="filter-content">
+                        <div class="price-inputs">
+                            <input type="number" placeholder="Min">
+                            <span>-</span>
+                            <input type="number" placeholder="Max">
+                        </div>
+                        <button class="btn-apply">Aplicar</button>
+                    </div>
+                </div>
+
+                <!-- RAM (Colapsado por padrÃ£o) -->
+                <div class="filter-widget collapsed">
+                    <div class="filter-header js-action-001">
+                        <span>MEMÃ“RIA RAM</span>
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                    <div class="filter-content">
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>8GB</span></label>
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>12GB</span></label>
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>16GB</span></label>
+                    </div>
+                </div>
+
+                <!-- Armazenamento (Colapsado por padrÃ£o) -->
+                <div class="filter-widget collapsed">
+                    <div class="filter-header js-action-001">
+                        <span>ARMAZENAMENTO</span>
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                    <div class="filter-content">
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>128GB</span></label>
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>256GB</span></label>
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>512GB</span></label>
+                        <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span><span>1TB</span></label>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Lista de Produtos -->
+            <div class="content-area">
+                <div class="product-grid">
+                    
+                    <!-- Produto 1 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col">
+                            <span class="badge blue">Novo</span>
+                            <span class="badge salmon">Stock Limitado</span>
+                        </div>
+                        <a href="user.html#wishlist" class="wishlist-btn"><i class="fa-regular fa-heart"></i></a>
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=400&auto=format&fit=crop" alt="iPhone 15 Pro Max">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(42)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">iPhone 15 Pro Max 256GB TitÃ¢nio</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old">1.450.000 Kz</span>
+                                    <span class="price-current highlight">1.250.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 2 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col"></div>
+                        <a href="user.html#wishlist" class="wishlist-btn"><i class="fa-regular fa-heart"></i></a>
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=400&auto=format&fit=crop" alt="Samsung Galaxy S24 Ultra">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span>(128)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">Samsung Galaxy S24 Ultra 512GB</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old"></span>
+                                    <span class="price-current">1.180.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 3 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col">
+                            <span class="badge salmon">Stock Limitado</span>
+                        </div>
+                        <a href="user.html#wishlist" class="wishlist-btn"><i class="fa-regular fa-heart"></i></a>
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=400&auto=format&fit=crop" alt="iPhone 14 Pro">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(15)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">iPhone 14 Pro 128GB Deep Purple</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old"></span>
+                                    <span class="price-current">890.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 4 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col"></div>
+                        <!-- BotÃ£o de wishlist ativo (amarelo) -->
+                        <a href="user.html#wishlist" class="wishlist-btn active"><i class="fa-solid fa-heart"></i></a>
+                        <div class="product-img">
+                            <!-- Placeholder visual para o Fold -->
+                            <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?q=80&w=400&auto=format&fit=crop" alt="Samsung Galaxy Z Fold5">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(89)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">Samsung Galaxy Z Fold5</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old"></span>
+                                    <span class="price-current">1.350.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 5 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col"></div>
+                        <a href="user.html#wishlist" class="wishlist-btn"><i class="fa-regular fa-heart"></i></a>
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=400&auto=format&fit=crop" alt="Huawei P60 Pro">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(12)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">Huawei P60 Pro 256GB Rococo Pearl</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old"></span>
+                                    <span class="price-current">985.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 6 -->
+                    <div class="product-card reveal">
+                        <div class="badges-col">
+                            <span class="badge salmon">Stock Limitado</span>
+                        </div>
+                        <a href="user.html#wishlist" class="wishlist-btn"><i class="fa-regular fa-heart"></i></a>
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?q=80&w=400&auto=format&fit=crop" alt="Xiaomi 13T Pro">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> <span>(5)</span>
+                            </div>
+                            <a href="produto-item.html"><h3 class="product-title">Xiaomi 13T Pro 512GB</h3></a>
+                            <div class="price-row">
+                                <div class="price-block">
+                                    <span class="price-old"></span>
+                                    <span class="price-current">650.000 Kz</span>
+                                </div>
+                                <a href="checkout.html" class="btn-add">Adicionar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PaginaÃ§Ã£o -->
+                <div class="pagination reveal">
+                    <a href="produtos.html" class="page-link"><i class="fa-solid fa-chevron-left"></i></a>
+                    <a href="produtos.html" class="page-link active">1</a>
+                    <a href="produtos.html" class="page-link">2</a>
+                    <a href="produtos.html" class="page-link">3</a>
+                    <span class="page-link dots">...</span>
+                    <a href="produtos.html" class="page-link">8</a>
+                    <a href="produtos.html" class="page-link"><i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">BrisaShop<span class="u-style-002">Tech</span></a>
+                <p>&copy; 2024 BrisaShopTech. Premium Tech in Angola.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <ul>
+                        <li><a href="../index.html">About Us</a></li>
+                        <li><a href="checkout.html">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <ul>
+                        <li><a href="user.html#pedidos">Returns</a></li>
+                        <li><a href="admin.html">Portal Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <ul>
+                        <li><a href="checkout.html">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/produtos.js"></script>
+</body>
+</html>
+
+
